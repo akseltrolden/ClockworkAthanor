@@ -8,8 +8,8 @@ async function init() {
   try {
     // Start both fetches simultaneously and wait for both to finish
     const [imgResponse, storyResponse] = await Promise.all([
-      fetch("./alphahex.png"),
-      fetch("./story.json")
+      fetch("./fonts/alphahex.png"),
+      fetch("./story/story.json")
     ]);
 
     if (!imgResponse.ok) {
