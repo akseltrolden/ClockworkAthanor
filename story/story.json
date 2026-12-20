@@ -1,0 +1,10 @@
+{
+  "text": "lorem ipsom",
+  "choices": {
+    "a": "dolor sit amet",
+    "b": "consectetur adipiscing elit",
+    "c": "sed do eiusmod tempor",
+    "d": "incididunt ut labore",
+    "e": "et dolore magna aliqua"
+  }
+}
